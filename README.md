@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0189-rotate-array](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0215-kth-largest-element-in-an-array) |
+| [0283-move-zeroes](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0303-range-sum-query-immutable) |
 | [0877-stone-game](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0877-stone-game) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0011-container-with-most-water) |
 | [0189-rotate-array](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0283-move-zeroes) |
 ## Tree
 |  |
 | ------- |
