@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0011-container-with-most-water) |
+| [0075-sort-colors](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0075-sort-colors) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0189-rotate-array](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0189-rotate-array) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0215-kth-largest-element-in-an-array) |
 | [0349-intersection-of-two-arrays](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -95,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0011-container-with-most-water) |
+| [0075-sort-colors](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0349-intersection-of-two-arrays) |
@@ -263,4 +266,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0303-range-sum-query-immutable) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/beheraamit330-cpu/problem-solving/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
